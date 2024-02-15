@@ -80,4 +80,8 @@ webservではスプリントの期間は**日曜日始まりの2週間**とし�
 > 
 > _Ken Schwaber, Jeff Sutherland. [スクラムガイド](https://scrumguides.org/docs/scrumguide/v2020/2020-Scrum-Guide-Japanese.pdf). 2022/10_
 
-レトロスペクティブでは、スプリントの振り返りを
+レトロスペクティブでは、スプリントの振り返りをKPT形式で行います。KPTとは、スプリントの出来事をKeep（良かったから続けたいこと)、Problem（問題・課題）に分け、Try（試したいこと）を議論する手法です。
+
+<img width="800" alt="スクリーンショット 2024-02-15 16 25 29" src="https://github.com/EringiShimeji/webserv/assets/59910028/dd9d2bb3-94d6-477b-9a70-174b6f4accb8">
+
+> 森一樹. [ふりかえりカタログ](https://speakerdeck.com/viva_tweet_x/retrospective-catalog-59bd3a29-314c-45dd-911b-f8e5f1308333?slide=51). 2024/02/15
