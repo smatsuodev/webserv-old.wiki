@@ -1,8 +1,5 @@
-<h1 align="center" data-z="hello" background="https://github.com/EringiShimeji/webserv/assets/59910028/12fc105f-4fda-4ec7-b2bf-17a644f88082">
-  <br>
+<h1 align="center" background="https://github.com/EringiShimeji/webserv/assets/59910028/0002cece-bf3b-4e4b-bad7-5451ec5e7d2a">
   <a href="https://github.com/users/EringiShimeji/projects/4/views/23">webserv</a>
-  <br>
-  <br>
 </h1>
 
 ## MTGの進行
