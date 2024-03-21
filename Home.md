@@ -1,9 +1,6 @@
-
-***
-
-### [プロジェクト](https://github.com/users/EringiShimeji/projects/4/views/23)
-
-***
+<h1 align="center">
+  <a href="https://github.com/users/EringiShimeji/projects/4/views/23">webserv</a>
+</h1>
 
 # MTGの進行
 
