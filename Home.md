@@ -5,7 +5,7 @@
 
 ***
 
-### MTGの進行
+# MTGの進行
 
 ## デイリースクラム
 1. 各自[このページ](https://github.com/pulls/review-requested)でレビュー依頼を確認
