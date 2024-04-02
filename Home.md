@@ -8,6 +8,7 @@
 1. 各自[このページ](https://github.com/pulls/review-requested)でレビュー依頼を確認
 2. [スプリントボード](https://github.com/users/EringiShimeji/projects/4/views/23)をみて、`In progress`のアイテムを上から確認
 3. [issue一覧](https://github.com/EringiShimeji/webserv/labels/Daily%20Scrum)から今スプリントのissueを開いて、共有事項を確認
+4. 共有事項が共有されたらチェックマークをつける
 
 ### リファインメント
 1. 今日の会議自体のタイムボックスを確認する
